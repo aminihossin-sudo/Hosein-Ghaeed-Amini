@@ -1,23 +1,28 @@
-<!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<!DOCTYPE html><html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#120d10">
-
-<title>HOSSEIN GHAEEDAMINI | Official</title>
-
-<style>
+<meta name="theme-color" content="#100d10"><title>حسین قائدامینی | وب‌سایت رسمی موسیقی و هنر</title><style>
 *{
  box-sizing:border-box;
+}
+
+html{
+ scroll-behavior:smooth;
 }
 
 body{
  margin:0;
  background:#100d10;
- color:#f8edf0;
+ color:#fff;
  font-family:Tahoma,Arial,sans-serif;
- line-height:2;
+ line-height:1.9;
+}
+
+:root{
+ --rose:#d99a9e;
+ --gold:#e8c49b;
+ --dark:#171217;
 }
 
 a{
@@ -26,70 +31,76 @@ a{
 }
 
 header{
- padding:20px 7%;
+ padding:22px 7%;
  display:flex;
  justify-content:space-between;
  align-items:center;
- background:#1a1218;
- border-bottom:1px solid #a66c7e;
+ background:#171217;
+ border-bottom:1px solid #765054;
 }
 
 .logo{
- color:#e7b3c1;
- font-size:16px;
+ font-size:17px;
  font-weight:bold;
- direction:ltr;
+ color:var(--gold);
+ letter-spacing:1px;
 }
 
 nav{
  display:flex;
  gap:20px;
  font-size:13px;
- color:#e8c5cf;
+ color:#e8c8ca;
+}
+
+nav a:hover{
+ color:#fff;
 }
 
 .hero{
  text-align:center;
- padding:90px 20px;
+ padding:95px 20px;
  background:
- radial-gradient(ellipse at top,#633a4b 0%,#24141e 45%,#100d10 85%);
- border-bottom:1px solid #b77b91;
+ radial-gradient(ellipse at top,#633e4b 0%,transparent 65%),
+ linear-gradient(145deg,#251821,#100d10 80%);
+ border-bottom:1px solid #765054;
 }
 
 .hero small{
- color:#e9b8c8;
+ color:var(--gold);
  letter-spacing:4px;
 }
 
 .hero h1{
- font-size:clamp(32px,8vw,60px);
+ font-size:clamp(30px,7vw,58px);
  line-height:1.5;
  margin:20px 0;
  direction:ltr;
- color:#f4d1dc;
- text-shadow:0 0 15px #d18ba8,
- 0 0 35px #a65d79;
+ background:linear-gradient(90deg,#e6b5b7,#fff1d5,#c78691);
+ -webkit-background-clip:text;
+ -webkit-text-fill-color:transparent;
 }
 
 .hero p{
- color:#e8c5cf;
+ color:#e2c9cb;
+ font-size:16px;
 }
 
 .btn{
  display:inline-block;
- background:linear-gradient(135deg,#f3c9d5,#b77991,#f5d5df);
- color:#25131c;
+ background:linear-gradient(135deg,#e9c6a4,#c77f88);
+ color:#24151a;
  padding:12px 30px;
- border-radius:30px;
+ border-radius:9px;
  margin-top:20px;
  font-weight:bold;
- box-shadow:0 0 18px #b7799166;
+ box-shadow:0 0 20px #c7869140;
  transition:.3s;
 }
 
 .btn:hover{
- box-shadow:0 0 30px #e8a9c0;
- transform:scale(1.04);
+ transform:translateY(-4px);
+ box-shadow:0 0 30px #e6aebc80;
 }
 
 section{
@@ -97,51 +108,89 @@ section{
 }
 
 .section-title{
- color:#e9b8c8;
- font-size:25px;
- margin-bottom:10px;
+ font-size:26px;
+ color:var(--gold);
+ margin:0 0 10px;
 }
 
 .sub{
- color:#bda5af;
+ color:#bca7aa;
  font-size:13px;
  margin-bottom:30px;
 }
 
+.tracks{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:22px;
+}
+
 .track{
- max-width:650px;
- margin:auto;
- background:linear-gradient(145deg,#30202a,#191318);
- border:1px solid #b77b91;
- border-radius:20px;
+ background:linear-gradient(145deg,#292027,#171217);
+ border:1px solid #75515a;
+ border-radius:16px;
  overflow:hidden;
- box-shadow:0 0 25px #a65d792b;
+ transition:.3s;
+ box-shadow:0 5px 20px #0005;
+}
+
+.track:hover{
+ transform:translateY(-6px);
+ border-color:#e6b2a7;
+ box-shadow:0 0 25px #d99a9e35;
 }
 
 .cover{
- height:200px;
+ height:170px;
  display:flex;
  align-items:center;
  justify-content:center;
- font-size:75px;
- color:#f2c7d5;
  background:
- radial-gradient(circle,#694052,#261823 70%);
- text-shadow:0 0 25px #f0b5ca;
+ radial-gradient(circle,#805563,#292027 75%);
+ color:#f0c9ba;
+ font-size:65px;
 }
 
 .track-content{
- padding:25px;
+ padding:20px;
 }
 
 .track h3{
- font-size:27px;
- color:#f2c7d5;
+ margin:0 0 8px;
+ color:#f0c6b8;
+ font-size:21px;
 }
 
 .track p{
- color:#c6aeb8;
- font-size:14px;
+ color:#bcaeb1;
+ font-size:13px;
+}
+
+.status{
+ display:inline-block;
+ border:1px solid #c58c8e;
+ color:#e7bdad;
+ padding:4px 12px;
+ border-radius:20px;
+ font-size:11px;
+}
+
+.music{
+ background:#211820;
+ border:1px solid #9b6974;
+ border-radius:16px;
+ padding:22px;
+ margin-top:20px;
+ box-shadow:0 0 25px #c7869120;
+}
+
+.music h3{
+ color:#f0c5b4;
+ font-size:23px;
+}
+
+.music p{
+ color:#c5b2b5;
 }
 
 audio{
@@ -151,62 +200,63 @@ audio{
 
 .download{
  display:inline-block;
- background:linear-gradient(135deg,#f3c9d5,#b77991);
- color:#25131c;
+ background:linear-gradient(135deg,#e9c6a4,#c77f88);
+ color:#24151a;
  padding:12px 25px;
- border-radius:25px;
+ border-radius:9px;
  font-weight:bold;
- margin-top:12px;
+ margin-top:10px;
 }
 
 .about{
- background:#1c141a;
- border-top:1px solid #855466;
- border-bottom:1px solid #855466;
+ background:#1b151b;
+ border-top:1px solid #765054;
+ border-bottom:1px solid #765054;
 }
 
 .about p{
- color:#d5bdc7;
- max-width:750px;
+ color:#d1bfc2;
+ max-width:800px;
 }
 
 .contact{
  text-align:center;
 }
 
+.contact p{
+ color:#c5b2b5;
+}
+
 footer{
- background:#090709;
- border-top:1px solid #805265;
+ background:#09080a;
+ border-top:1px solid #765054;
  text-align:center;
  padding:30px 15px;
- color:#c39aa9;
+ color:#c29b9e;
  font-size:12px;
 }
 
 .shine{
- background:linear-gradient(
-  90deg,
-  #b77991,
-  #ffe4ed,
-  #c58ba1,
-  #ffe4ed,
-  #b77991
- );
- background-size:200% auto;
- -webkit-background-clip:text;
- background-clip:text;
- color:transparent;
- animation:shine 5s linear infinite;
+ animation:shine 4s infinite;
 }
 
 @keyframes shine{
- to{background-position:200% center}
+ 0%,100%{
+  text-shadow:0 0 5px #d99a9e;
+ }
+ 50%{
+  text-shadow:0 0 22px #f5d6c2,0 0 35px #d99a9e;
+ }
 }
 
 @media(max-width:600px){
  header{
   flex-direction:column;
-  gap:12px;
+  gap:15px;
+  padding:18px 5%;
+ }
+ nav{
+  gap:15px;
  }
  section{
   padding:40px 5%;
@@ -214,109 +264,86 @@ footer{
  .hero{
   padding:65px 15px;
  }
- nav{
-  gap:15px;
- }
 }
-</style>
-</head>
+</style></head><body><header>
+ <div class="logo shine">HOSSEIN GHAEEDAMINI</div> <nav>
+  <a href="#home">خانه</a>
+  <a href="#music">آهنگ‌ها</a>
+  <a href="#about">درباره من</a>
+  <a href="#contact">ارتباط</a>
+ </nav>
+</header><div class="hero" id="home"><small>OFFICIAL MUSIC & ART</small>
 
-<body>
-
-<header>
-
-<div class="logo">HOSSEIN GHAEEDAMINI</div>
-
-<nav>
-<a href="#home">خانه</a>
-<a href="#music">آهنگ‌ها</a>
-<a href="#about">درباره من</a>
-<a href="#contact">ارتباط</a>
-</nav>
-
-</header>
-
-<div class="hero" id="home">
-
-<small>OFFICIAL MUSIC & ART</small>
-
-<h1 class="shine">
-HOSSEIN<br>GHAEEDAMINI
-</h1>
-
-<p>دنیایی از احساس، موسیقی و هنر</p>
-
-<a class="btn" href="#music">ورود به دنیای موسیقی</a>
-
-</div>
-
-<section id="music">
-
-<h2 class="section-title">آثار هنری من</h2>
-
-<div class="sub">
-موسیقی رسمی حسین قائدامینی
-</div>
-
-<div class="track">
-
-<div class="cover">♫</div>
-
-<div class="track-content">
-
-<h3 class="shine">ایران من</h3>
-
-<p>اثر هنری حسین قائدامینی</p>
-
-<audio controls preload="metadata">
-<source src="./iran-man.mp3" type="audio/mpeg">
-مرورگر شما از پخش موسیقی پشتیبانی نمی‌کند.
-</audio>
-
-<a class="download" href="./iran-man.mp3" download>
+ <h1>HOSSEIN<br>GHAEEDAMINI</h1> <p>دنیایی از احساس، موسیقی و هنر</p> <a class="btn" href="#music">
+ مشاهده آثار هنری
+ </a></div><section id="music"> <h2 class="section-title shine">آثار هنری من</h2> <div class="sub">
+ مجموعه آثار و آهنگ‌های حسین قائدامینی
+ </div> <div class="music">  <h3>🎵 ایران من</h3>  <p>اثری هنری از حسین قائدامینی</p>  <audio controls preload="metadata">
+   <source src="ایران من تنظیم حسین قائدامینی.mp3" type="audio/mpeg">
+   مرورگر شما از پخش موسیقی پشتیبانی نمی‌کند.
+  </audio><a class="download"
+href="ایران من تنظیم حسین قائدامینی.mp3"
+download>
 ⬇ دانلود آهنگ ایران من
 </a>
 
-</div>
-</div>
+ </div> <div class="tracks">  <article class="track">
+   <div class="cover">♫</div>
+   <div class="track-content">
+    <h3>مادر</h3>
+    <p>اثری احساسی و ماندگار</p>
+    <span class="status">اثر هنری</span>
+   </div>
+  </article>  <article class="track">
+   <div class="cover">♪</div>
+   <div class="track-content">
+    <h3>بابا</h3>
+    <p>تقدیم به تمام پدران</p>
+    <span class="status">اثر هنری</span>
+   </div>
+  </article>  <article class="track">
+   <div class="cover">♬</div>
+   <div class="track-content">
+    <h3>من نبودم</h3>
+    <p>اثری متفاوت و طنزآمیز</p>
+    <span class="status">اثر هنری</span>
+   </div>
+  </article>  <article class="track">
+   <div class="cover">♫</div>
+   <div class="track-content">
+    <h3>دلیل شیدایی</h3>
+    <p>روایتی از احساس و عشق</p>
+    <span class="status">اثر هنری</span>
+   </div>
+  </article>  <article class="track">
+   <div class="cover">♪</div>
+   <div class="track-content">
+    <h3>یلدا</h3>
+    <p>اثری با حال‌وهوای شب یلدا</p>
+    <span class="status">اثر هنری</span>
+   </div>
+  </article> </div>
+</section><section class="about" id="about"> <h2 class="section-title shine">
+ درباره خالق آثار
+ </h2> <p>
+ حسین قائدامینی، خالق آثار هنری و ایده‌پرداز موسیقی؛
+ با تلفیق خلاقیت انسانی و همکاری هوش مصنوعی.
+ هدف، خلق تجربه‌هایی متفاوت از موسیقی و احساس است.
+ </p> <p>
+ ترانه و تنظیم: حسین قائدامینی
+ <br>
+ اجرا: هوش مصنوعی
+ </p></section><section class="contact" id="contact"> <h2 class="section-title">
+ همراه آثار ما باشید
+ </h2> <p>
+ به دنیای موسیقی و هنر حسین قائدامینی خوش آمدید.
+ </p> <a class="btn" href="#music">
+ شنیدن آثار
+ </a></section><footer> <div class="shine">
+ HOSSEIN GHAEEDAMINI
+ </div>© 2026 All Rights Reserved
 
-</section>
+ <br>OFFICIAL MUSIC & ART
 
-<section class="about" id="about">
-
-<h2 class="section-title">درباره من</h2>
-
-<p>
-حسین قائدامینی، خالق آثار هنری و ایده‌پرداز موسیقی.
-آثاری با تلفیق خلاقیت انسانی و همکاری هوش مصنوعی.
-هدف، خلق تجربه‌هایی متفاوت از موسیقی و احساس است.
-</p>
-
-<p>
-ترانه و تنظیم: حسین قائدامینی
-</p>
-
-</section>
-
-<section class="contact" id="contact">
-
-<h2 class="section-title">همراه آثار من باشید</h2>
-
-<p>به دنیای موسیقی و هنر من خوش آمدید.</p>
-
-<a class="btn" href="#music">شنیدن آثار</a>
-
-</section>
-
-<footer>
-
-HOSSEIN GHAEEDAMINI © 2026
-
-<br>
-
-OFFICIAL MUSIC & ART
-
-</footer>
-
-</body>
+</footer></body>
 </html>
