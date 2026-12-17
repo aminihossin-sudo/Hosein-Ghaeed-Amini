@@ -1,349 +1,199 @@
-<!DOCTYPE html><html lang="fa" dir="rtl">
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#100d10"><title>حسین قائدامینی | وب‌سایت رسمی موسیقی و هنر</title><style>
-*{
- box-sizing:border-box;
-}
-
-html{
- scroll-behavior:smooth;
-}
-
-body{
- margin:0;
- background:#100d10;
- color:#fff;
- font-family:Tahoma,Arial,sans-serif;
- line-height:1.9;
-}
-
+<meta name="theme-color" content="#080808">
+<meta name="description" content="وب‌سایت رسمی موسیقی و آثار هنری حسین قائدامینی">
+<title>حسین قائدامینی | وب‌سایت رسمی موسیقی و هنر</title>
+<style>
 :root{
- --rose:#d99a9e;
- --gold:#e8c49b;
- --dark:#171217;
+  --gold:#e7b84f; --gold2:#fff0b0; --bg:#080808;
+  --panel:rgba(17,17,17,.88); --muted:#c5bda9;
 }
-
-a{
- text-decoration:none;
- color:inherit;
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:#f7f2e8;
+  font-family:Tahoma,Arial,sans-serif;line-height:1.9;overflow-x:hidden
 }
-
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(1160px,92%);margin:auto}
 header{
- padding:22px 7%;
- display:flex;
- justify-content:space-between;
- align-items:center;
- background:#171217;
- border-bottom:1px solid #765054;
+  position:sticky;top:0;z-index:20;
+  background:rgba(5,5,5,.88);backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(231,184,79,.28)
 }
-
-.logo{
- font-size:17px;
- font-weight:bold;
- color:var(--gold);
- letter-spacing:1px;
-}
-
-nav{
- display:flex;
- gap:20px;
- font-size:13px;
- color:#e8c8ca;
-}
-
-nav a:hover{
- color:#fff;
-}
-
+.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:13px;font-weight:bold;letter-spacing:.5px}
+.brand img{width:58px;height:58px;object-fit:contain}
+.brand span{font-size:15px;color:var(--gold2)}
+nav{display:flex;gap:25px;color:#e8dfcc;font-size:14px}
+nav a:hover{color:var(--gold)}
 .hero{
- text-align:center;
- padding:95px 20px;
- background:
- radial-gradient(ellipse at top,#633e4b 0%,transparent 65%),
- linear-gradient(145deg,#251821,#100d10 80%);
- border-bottom:1px solid #765054;
+  min-height:640px;display:grid;place-items:center;text-align:center;
+  position:relative;isolation:isolate;overflow:hidden;
+  background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.48)),url("background-tehran.webp") center 38%/cover no-repeat;
 }
-
-.hero small{
- color:var(--gold);
- letter-spacing:4px;
+.hero:before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(ellipse at center,transparent 5%,rgba(0,0,0,.62) 90%);
 }
-
-.hero h1{
- font-size:clamp(30px,7vw,58px);
- line-height:1.5;
- margin:20px 0;
- direction:ltr;
- background:linear-gradient(90deg,#e6b5b7,#fff1d5,#c78691);
- -webkit-background-clip:text;
- -webkit-text-fill-color:transparent;
-}
-
-.hero p{
- color:#e2c9cb;
- font-size:16px;
-}
-
+.hero-inner{padding:80px 18px}
+.hero-logo{width:170px;height:170px;object-fit:contain;margin:0 auto 12px;filter:drop-shadow(0 0 24px rgba(231,184,79,.38))}
+.eyebrow{color:var(--gold2);letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(34px,7vw,68px);line-height:1.35;margin:10px 0;color:#fff;text-shadow:0 3px 25px #000}
+.hero p{color:#e0d5bf;font-size:clamp(15px,2vw,19px);margin:12px 0 25px}
 .btn{
- display:inline-block;
- background:linear-gradient(135deg,#e9c6a4,#c77f88);
- color:#24151a;
- padding:12px 30px;
- border-radius:9px;
- margin-top:20px;
- font-weight:bold;
- box-shadow:0 0 20px #c7869140;
- transition:.3s;
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:12px 25px;border-radius:8px;font-weight:bold;
+  color:#17110a;background:linear-gradient(135deg,#fff0b0,#d69a2d 55%,#ffe7a0);
+  box-shadow:0 0 24px rgba(231,184,79,.2);transition:.25s
 }
-
-.btn:hover{
- transform:translateY(-4px);
- box-shadow:0 0 30px #e6aebc80;
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 32px rgba(231,184,79,.4)}
+section{padding:78px 0}
+.section-head{text-align:center;margin-bottom:34px}
+.section-head h2{font-size:clamp(25px,4vw,36px);margin:0;color:var(--gold2)}
+.section-head p{color:var(--muted);margin:8px 0 0}
+.music{background:linear-gradient(180deg,#0a0a0a,#17130c 50%,#090909)}
+.music-card{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  max-width:940px;margin:auto;border:1px solid rgba(231,184,79,.5);
+  border-radius:18px;overflow:hidden;background:var(--panel);
+  box-shadow:0 15px 55px rgba(0,0,0,.45),0 0 28px rgba(231,184,79,.08)
 }
-
-section{
- padding:60px 7%;
+.poster{width:100%;height:100%;min-height:440px;object-fit:cover;object-position:center}
+.music-info{padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;justify-content:center}
+.tag{color:var(--gold);font-size:12px;letter-spacing:2px}
+.music-info h3{font-size:clamp(30px,5vw,46px);margin:7px 0;color:#fff}
+.music-info p{color:#c9c0ae;margin:0 0 20px}
+audio{width:100%;margin:10px 0 22px;accent-color:var(--gold)}
+.download{align-self:flex-start}
+.note{font-size:12px;color:#a79b84;margin-top:15px}
+.gallery{
+  background:linear-gradient(rgba(0,0,0,.74),rgba(0,0,0,.84)),url("background-sunset.webp") center/cover fixed;
 }
-
-.section-title{
- font-size:26px;
- color:var(--gold);
- margin:0 0 10px;
-}
-
-.sub{
- color:#bca7aa;
- font-size:13px;
- margin-bottom:30px;
-}
-
-.tracks{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
- gap:22px;
-}
-
-.track{
- background:linear-gradient(145deg,#292027,#171217);
- border:1px solid #75515a;
- border-radius:16px;
- overflow:hidden;
- transition:.3s;
- box-shadow:0 5px 20px #0005;
-}
-
-.track:hover{
- transform:translateY(-6px);
- border-color:#e6b2a7;
- box-shadow:0 0 25px #d99a9e35;
-}
-
-.cover{
- height:170px;
- display:flex;
- align-items:center;
- justify-content:center;
- background:
- radial-gradient(circle,#805563,#292027 75%);
- color:#f0c9ba;
- font-size:65px;
-}
-
-.track-content{
- padding:20px;
-}
-
-.track h3{
- margin:0 0 8px;
- color:#f0c6b8;
- font-size:21px;
-}
-
-.track p{
- color:#bcaeb1;
- font-size:13px;
-}
-
-.status{
- display:inline-block;
- border:1px solid #c58c8e;
- color:#e7bdad;
- padding:4px 12px;
- border-radius:20px;
- font-size:11px;
-}
-
-.music{
- background:#211820;
- border:1px solid #9b6974;
- border-radius:16px;
- padding:22px;
- margin-top:20px;
- box-shadow:0 0 25px #c7869120;
-}
-
-.music h3{
- color:#f0c5b4;
- font-size:23px;
-}
-
-.music p{
- color:#c5b2b5;
-}
-
-audio{
- width:100%;
- margin:20px 0;
-}
-
-.download{
- display:inline-block;
- background:linear-gradient(135deg,#e9c6a4,#c77f88);
- color:#24151a;
- padding:12px 25px;
- border-radius:9px;
- font-weight:bold;
- margin-top:10px;
-}
-
+.gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.gallery figure{margin:0;overflow:hidden;border-radius:16px;border:1px solid rgba(231,184,79,.42);background:#111}
+.gallery img{width:100%;height:390px;object-fit:cover;transition:transform .6s}
+.gallery figure:hover img{transform:scale(1.045)}
+.gallery figcaption{text-align:center;padding:13px;color:var(--gold2)}
 .about{
- background:#1b151b;
- border-top:1px solid #765054;
- border-bottom:1px solid #765054;
+  background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.65)),url("background-tehran.webp") center/cover;
 }
-
-.about p{
- color:#d1bfc2;
- max-width:800px;
+.about-box{max-width:800px;margin:auto;text-align:center;padding:35px;border:1px solid rgba(231,184,79,.35);border-radius:16px;background:rgba(10,10,10,.72)}
+.about-box p{color:#ded5c4}
+.credits{color:var(--gold2);font-size:14px}
+footer{padding:30px 15px;text-align:center;background:#050505;border-top:1px solid rgba(231,184,79,.25);color:#a99c82;font-size:12px}
+footer img{width:75px;height:75px;object-fit:contain;margin:0 auto 8px}
+@media(max-width:720px){
+ .nav{flex-direction:column;padding:12px 0}
+ nav{gap:16px;flex-wrap:wrap;justify-content:center}
+ .brand img{width:48px;height:48px}
+ .hero{min-height:560px;background-position:56% center}
+ .hero-logo{width:135px;height:135px}
+ section{padding:55px 0}
+ .music-card{grid-template-columns:1fr}
+ .poster{min-height:0;height:auto;max-height:620px;object-fit:contain;background:#050505}
+ .music-info{padding:25px}
+ .gallery-grid{grid-template-columns:1fr}
+ .gallery img{height:auto;max-height:560px;object-fit:cover}
+ .gallery{background-attachment:scroll}
+ .about-box{padding:24px}
 }
+</style>
+</head>
+<body>
 
-.contact{
- text-align:center;
-}
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">
+      <img src="logo.png" alt="لوگوی حسین قائدامینی">
+      <span>HOSSEIN GHAEED AMINI</span>
+    </a>
+    <nav aria-label="منوی اصلی">
+      <a href="#home">خانه</a>
+      <a href="#music">آهنگ‌ها</a>
+      <a href="#gallery">گالری تصاویر</a>
+      <a href="#about">درباره من</a>
+    </nav>
+  </div>
+</header>
 
-.contact p{
- color:#c5b2b5;
-}
+<main>
+  <section class="hero" id="home">
+    <div class="hero-inner wrap">
+      <img class="hero-logo" src="logo.png" alt="لوگوی رسمی">
+      <div class="eyebrow">OFFICIAL MUSIC & ART</div>
+      <h1>حسین قائدامینی</h1>
+      <p>دنیایی از موسیقی، احساس و هنر</p>
+      <a class="btn" href="#music">🎧 شنیدن آثار</a>
+    </div>
+  </section>
 
-footer{
- background:#09080a;
- border-top:1px solid #765054;
- text-align:center;
- padding:30px 15px;
- color:#c29b9e;
- font-size:12px;
-}
+  <section class="music" id="music">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>آثار هنری من</h2>
+        <p>موسیقی و آثار حسین قائدامینی</p>
+      </div>
 
-.shine{
- animation:shine 4s infinite;
-}
+      <article class="music-card">
+        <img class="poster" src="iran-man-poster.webp" alt="پوستر آهنگ ایران من">
+        <div class="music-info">
+          <span class="tag">اثر ویژه</span>
+          <h3>ایران من</h3>
+          <p>اثری هنری از حسین قائدامینی</p>
 
-@keyframes shine{
- 0%,100%{
-  text-shadow:0 0 5px #d99a9e;
- }
- 50%{
-  text-shadow:0 0 22px #f5d6c2,0 0 35px #d99a9e;
- }
-}
+          <audio controls preload="metadata">
+            <source src="iran-man.mp3" type="audio/mpeg">
+            مرورگر شما از پخش موسیقی پشتیبانی نمی‌کند.
+          </audio>
 
-@media(max-width:600px){
- header{
-  flex-direction:column;
-  gap:15px;
-  padding:18px 5%;
- }
- nav{
-  gap:15px;
- }
- section{
-  padding:40px 5%;
- }
- .hero{
-  padding:65px 15px;
- }
-}
-</style></head><body><header>
- <div class="logo shine">HOSSEIN GHAEEDAMINI</div> <nav>
-  <a href="#home">خانه</a>
-  <a href="#music">آهنگ‌ها</a>
-  <a href="#about">درباره من</a>
-  <a href="#contact">ارتباط</a>
- </nav>
-</header><div class="hero" id="home"><small>OFFICIAL MUSIC & ART</small>
+          <a class="btn download" href="iran-man.mp3" download="iran-man.mp3">⬇ دانلود آهنگ ایران من</a>
+          <div class="note">اگر پخش انجام نشد، نام فایل صوتی در مخزن باید دقیقاً <bdi>iran-man.mp3</bdi> باشد.</div>
+        </div>
+      </article>
+    </div>
+  </section>
 
- <h1>HOSSEIN<br>GHAEEDAMINI</h1> <p>دنیایی از احساس، موسیقی و هنر</p> <a class="btn" href="#music">
- مشاهده آثار هنری
- </a></div><section id="music"> <h2 class="section-title shine">آثار هنری من</h2> <div class="sub">
- مجموعه آثار و آهنگ‌های حسین قائدامینی
- </div> <div class="music">  <h3>🎵 ایران من</h3>  <p>اثری هنری از حسین قائدامینی</p>  <audio controls preload="metadata">
-   <source src="ایران من تنظیم حسین قائدامینی.mp3" type="audio/mpeg">
-   مرورگر شما از پخش موسیقی پشتیبانی نمی‌کند.
-  </audio><a class="download"
-href="ایران من تنظیم حسین قائدامینی.mp3"
-download>
-⬇ دانلود آهنگ ایران من
-</a>
+  <section class="gallery" id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>گالری تصاویر</h2>
+        <p>لحظه‌هایی از دنیای هنری حسین قائدامینی</p>
+      </div>
+      <div class="gallery-grid">
+        <figure>
+          <img src="background-tehran.webp" alt="تصویر هنرمند در پس‌زمینه شهر">
+          <figcaption>هنر، هویت و نگاه</figcaption>
+        </figure>
+        <figure>
+          <img src="background-sunset.webp" alt="تصویر هنرمند هنگام غروب">
+          <figcaption>روایت احساس در قاب تصویر</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 
- </div> <div class="tracks">  <article class="track">
-   <div class="cover">♫</div>
-   <div class="track-content">
-    <h3>مادر</h3>
-    <p>اثری احساسی و ماندگار</p>
-    <span class="status">اثر هنری</span>
-   </div>
-  </article>  <article class="track">
-   <div class="cover">♪</div>
-   <div class="track-content">
-    <h3>بابا</h3>
-    <p>تقدیم به تمام پدران</p>
-    <span class="status">اثر هنری</span>
-   </div>
-  </article>  <article class="track">
-   <div class="cover">♬</div>
-   <div class="track-content">
-    <h3>من نبودم</h3>
-    <p>اثری متفاوت و طنزآمیز</p>
-    <span class="status">اثر هنری</span>
-   </div>
-  </article>  <article class="track">
-   <div class="cover">♫</div>
-   <div class="track-content">
-    <h3>دلیل شیدایی</h3>
-    <p>روایتی از احساس و عشق</p>
-    <span class="status">اثر هنری</span>
-   </div>
-  </article>  <article class="track">
-   <div class="cover">♪</div>
-   <div class="track-content">
-    <h3>یلدا</h3>
-    <p>اثری با حال‌وهوای شب یلدا</p>
-    <span class="status">اثر هنری</span>
-   </div>
-  </article> </div>
-</section><section class="about" id="about"> <h2 class="section-title shine">
- درباره خالق آثار
- </h2> <p>
- حسین قائدامینی، خالق آثار هنری و ایده‌پرداز موسیقی؛
- با تلفیق خلاقیت انسانی و همکاری هوش مصنوعی.
- هدف، خلق تجربه‌هایی متفاوت از موسیقی و احساس است.
- </p> <p>
- ترانه و تنظیم: حسین قائدامینی
- <br>
- اجرا: هوش مصنوعی
- </p></section><section class="contact" id="contact"> <h2 class="section-title">
- همراه آثار ما باشید
- </h2> <p>
- به دنیای موسیقی و هنر حسین قائدامینی خوش آمدید.
- </p> <a class="btn" href="#music">
- شنیدن آثار
- </a></section><footer> <div class="shine">
- HOSSEIN GHAEEDAMINI
- </div>© 2026 All Rights Reserved
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>درباره خالق آثار</h2>
+      </div>
+      <div class="about-box">
+        <p>حسین قائدامینی، خالق آثار هنری و ایده‌پرداز موسیقی؛ با علاقه به خلق تجربه‌هایی متفاوت از موسیقی و احساس.</p>
+        <p class="credits">ترانه و تنظیم: حسین قائدامینی<br>اجرا: هوش مصنوعی</p>
+      </div>
+    </div>
+  </section>
+</main>
 
- <br>OFFICIAL MUSIC & ART
-
-</footer></body>
+<footer>
+  <img src="logo.png" alt="لوگو">
+  <div>HOSSEIN GHAEED AMINI © 2026</div>
+  <div>OFFICIAL MUSIC & ART</div>
+</footer>
+</body>
 </html>
