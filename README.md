@@ -1,2 +1,2 @@
-# Hosein-Ghaeed-Amini
+# HoseinGhaeedAmini
 Official Music &amp; Art Website
