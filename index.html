@@ -1,9 +1,9 @@
-<!DOCTYPE html><html lang="fa" dir="rtl">
-<head>
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080808">
 <meta name="description" content="وب‌سایت رسمی حسین قائدامینی؛ موسیقی، هنر و آثار اختصاصی"><title>HOSSEIN GHAEED AMINI | Official Music & Art</title><style>
+
 :root{
 --gold:#e7b84f;
 --gold2:#fff0b0;
@@ -12,9 +12,13 @@
 --muted:#c5bda9;
 }
 
-*{box-sizing:border-box}
+*{
+box-sizing:border-box;
+}
 
-html{scroll-behavior:smooth}
+html{
+scroll-behavior:smooth;
+}
 
 body{
 margin:0;
@@ -24,13 +28,22 @@ font-family:Tahoma,Arial,sans-serif;
 line-height:1.9;
 }
 
-a{text-decoration:none;color:inherit}
-img{max-width:100%;display:block}
+a{
+text-decoration:none;
+color:inherit;
+}
+
+img{
+max-width:100%;
+display:block;
+}
 
 .wrap{
 width:min(1150px,92%);
 margin:auto;
 }
+
+/* HEADER */
 
 header{
 position:sticky;
@@ -76,7 +89,11 @@ flex-wrap:wrap;
 font-size:13px;
 }
 
-nav a:hover{color:var(--gold)}
+nav a:hover{
+color:var(--gold);
+}
+
+/* HERO */
 
 .hero{
 min-height:590px;
@@ -88,7 +105,9 @@ linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.88)),
 url("background-tehran.webp") center/cover;
 }
 
-.hero-inner{padding:75px 10px}
+.hero-inner{
+padding:75px 10px;
+}
 
 .hero-logo{
 width:155px;
@@ -115,6 +134,8 @@ color:#e0d5bf;
 font-size:18px;
 }
 
+/* BUTTON */
+
 .btn{
 display:inline-block;
 padding:11px 24px;
@@ -130,7 +151,11 @@ transform:translateY(-3px);
 box-shadow:0 0 20px #b98b37;
 }
 
-section{padding:75px 0}
+/* SECTIONS */
+
+section{
+padding:75px 0;
+}
 
 .section-head{
 text-align:center;
@@ -147,6 +172,8 @@ margin:0;
 color:var(--muted);
 font-size:14px;
 }
+
+/* MUSIC */
 
 .music{
 background:linear-gradient(#090909,#17130c,#090909);
@@ -179,7 +206,9 @@ object-fit:cover;
 background:#050505;
 }
 
-.music-info{padding:23px}
+.music-info{
+padding:23px;
+}
 
 .tag{
 color:var(--gold);
@@ -208,6 +237,8 @@ accent-color:var(--gold);
 font-size:13px;
 margin-top:8px;
 }
+
+/* GALLERY */
 
 .gallery{
 background:
@@ -246,6 +277,8 @@ color:var(--gold2);
 padding:12px;
 }
 
+/* ABOUT */
+
 .about{
 background:
 linear-gradient(90deg,#000e,#000b),
@@ -267,46 +300,64 @@ color:#ded5c4;
 font-size:15px;
 }
 
-.credits{color:var(--gold2)!important}
+.credits{
+color:var(--gold2)!important;
+}
 
-.social{background:#0d0c0a}
+/* SOCIAL MEDIA */
+
+.social{
+background:
+linear-gradient(#080808,#11100c,#080808);
+text-align:center;
+}
 
 .social-grid{
-display:grid;
-grid-template-columns:repeat(3,minmax(0,1fr));
-gap:18px;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-wrap:wrap;
+gap:22px 35px;
 }
 
 .social-card{
-border:1px solid #80632b;
-background:linear-gradient(145deg,#1b1811,#090909);
-border-radius:14px;
-padding:24px 10px;
-text-align:center;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:11px;
+padding:10px 5px;
+background:transparent;
+border:none;
+border-radius:0;
 transition:.3s;
+direction:ltr;
 }
 
 .social-card:hover{
 transform:translateY(-5px);
-border-color:var(--gold2);
-box-shadow:0 0 20px #80632b55;
 }
 
-.social-icon{
-font-size:30px;
-color:var(--gold);
+.social-card img{
+width:36px;
+height:36px;
+object-fit:contain;
+transition:.3s;
+}
+
+.social-card:hover img{
+filter:drop-shadow(0 0 9px var(--gold));
+transform:scale(1.12);
 }
 
 .social-card h3{
-font-size:17px;
+font-family:Arial,sans-serif;
+font-size:16px;
+font-weight:bold;
 color:var(--gold2);
-margin:5px;
+margin:0;
 }
 
-.social-card span{
-font-size:12px;
-color:#bdb29d;
-}
+/* FOOTER */
 
 footer{
 text-align:center;
@@ -324,6 +375,8 @@ object-fit:contain;
 margin:auto auto 8px;
 }
 
+/* MOBILE */
+
 @media(max-width:700px){
 
 .nav{
@@ -336,24 +389,30 @@ justify-content:center;
 gap:13px;
 }
 
-.brand{justify-content:center}
+.brand{
+justify-content:center;
+}
 
-.hero{min-height:500px}
+.hero{
+min-height:500px;
+}
 
-.music-grid{grid-template-columns:1fr}
+.music-grid{
+grid-template-columns:1fr;
+}
 
-.gallery-grid{grid-template-columns:1fr}
+.gallery-grid{
+grid-template-columns:1fr;
+}
 
 .gallery img{
 height:auto;
 max-height:500px;
 }
 
-.social-grid{
-grid-template-columns:repeat(2,minmax(0,1fr));
+section{
+padding:55px 0;
 }
-
-section{padding:55px 0}
 
 .poster{
 height:auto;
@@ -361,11 +420,26 @@ max-height:500px;
 object-fit:contain;
 }
 
-.about-box{padding:22px}
+.about-box{
+padding:22px;
+}
+
+.social-grid{
+gap:16px 22px;
+}
+
+.social-card img{
+width:30px;
+height:30px;
+}
+
+.social-card h3{
+font-size:14px;
+}
 
 }
-</style></head><body><header>
-<div class="wrap nav"><a class="brand" href="#home">
+
+</style></head><body><!-- HEADER --><header><div class="wrap nav"><a class="brand" href="#home">
 <img src="logo.png" alt="H Logo">
 <span>HOSSEIN GHAEED AMINI</span>
 </a><nav>
@@ -374,74 +448,55 @@ object-fit:contain;
 <a href="#gallery">گالری</a>
 <a href="#about">بیوگرافی</a>
 <a href="#social">ارتباط با من</a>
-</nav></div>
-</header><main><section class="hero" id="home">
-<div class="hero-inner wrap"><img class="hero-logo" src="logo.png" alt="Official Logo"><div class="eyebrow">OFFICIAL MUSIC & ART</div><h1>حسین قائدامینی</h1><p>موسیقی، احساس، هنر و روایت زندگی</p><a class="btn" href="#music">🎧 EXPLORE MY MUSIC</a>
+</nav></div></header><main><!-- HERO --><section class="hero" id="home"><div class="hero-inner wrap"><img class="hero-logo" src="logo.png" alt="Official Logo"><div class="eyebrow">OFFICIAL MUSIC & ART</div><h1>حسین قائدامینی</h1><p>موسیقی، احساس، هنر و روایت زندگی</p><a class="btn" href="#music">🎧 EXPLORE MY MUSIC</a>
 
-</div>
-</section><section class="music" id="music">
-<div class="wrap"><div class="section-head">
+</div></section><!-- MUSIC ARCHIVE --><section class="music" id="music"><div class="wrap"><div class="section-head">
 <h2>آرشیو موسیقی</h2>
 <p>OFFICIAL MUSIC COLLECTION</p>
-</div><div class="music-grid"><article class="music-card">
-<img class="poster" src="iran-man-poster.webp" alt="Iran Man Poster">
-<div class="music-info">
-<span class="tag">SPECIAL RELEASE</span>
-<h3>ایران من | Iran Man</h3>
-<p>اثری هنری با نگاهی به هویت، عشق و سرزمین.</p>
-<audio controls preload="none">
+</div><div class="music-grid"><!-- IRAN MAN --><article class="music-card"><img class="poster" src="iran-man-poster.webp" alt="Iran Man Poster"><div class="music-info"><span class="tag">SPECIAL RELEASE</span>
+
+<h3>ایران من | Iran Man</h3><p>اثری هنری با نگاهی به هویت، عشق و سرزمین.</p><audio controls preload="none">
 <source src="iran-man.mp3" type="audio/mpeg">
-</audio>
-<a class="btn download" href="iran-man.mp3" download>⬇ دانلود آهنگ</a>
+</audio><a class="btn download" href="iran-man.mp3" download>⬇ دانلود آهنگ</a>
+
 </div>
-</article><article class="music-card">
-<img class="poster" src="madar-poster.png" alt="Madar Poster">
-<div class="music-info">
-<span class="tag">EMOTIONAL RELEASE</span>
-<h3>مادر | Madar</h3>
-<p>روایتی سرشار از عشق، دلتنگی و مهر مادر.</p>
-<audio controls preload="none">
+</article><!-- MADAR --><article class="music-card"><img class="poster" src="madar-poster.png" alt="Madar Poster"><div class="music-info"><span class="tag">EMOTIONAL RELEASE</span>
+
+<h3>مادر | Madar</h3><p>روایتی سرشار از عشق، دلتنگی و مهر مادر.</p><audio controls preload="none">
 <source src="madar.mp3" type="audio/mpeg">
-</audio>
-<a class="btn download" href="madar.mp3" download>⬇ دانلود آهنگ</a>
+</audio><a class="btn download" href="madar.mp3" download>⬇ دانلود آهنگ</a>
+
 </div>
-</article><article class="music-card">
-<img class="poster" src="ey-eshgh-man-poster.png" alt="Ey Eshgh Man Poster">
-<div class="music-info">
-<span class="tag">NEW RELEASE</span>
-<h3>ای عشق من | Ey Eshgh Man</h3>
-<p>روایتی موسیقایی از عشق و احساس.</p>
-<audio controls preload="none">
+</article><!-- EY ESHGH MAN --><article class="music-card"><img class="poster" src="ey-eshgh-man-poster.png" alt="Ey Eshgh Man Poster"><div class="music-info"><span class="tag">NEW RELEASE</span>
+
+<h3>ای عشق من | Ey Eshgh Man</h3><p>روایتی موسیقایی از عشق و احساس.</p><audio controls preload="none">
 <source src="ey-eshgh-man.mp3" type="audio/mpeg">
-</audio>
-<a class="btn download" href="ey-eshgh-man.mp3" download>⬇ دانلود آهنگ</a>
+</audio><a class="btn download" href="ey-eshgh-man.mp3" download>⬇ دانلود آهنگ</a>
+
 </div>
-</article><article class="music-card">
-<img class="poster" src="dalil-shidai-poster.png" alt="Dalil Shidai Poster">
-<div class="music-info">
-<span class="tag">NEW RELEASE</span>
-<h3>دلیل شیدایی | Dalil Shidai</h3>
-<p>اثری احساسی از مجموعه آثار حسین قائدامینی.</p>
-<audio controls preload="none">
+</article><!-- DALIL SHIDAI --><article class="music-card"><img class="poster" src="dalil-shidai-poster.png" alt="Dalil Shidai Poster"><div class="music-info"><span class="tag">NEW RELEASE</span>
+
+<h3>دلیل شیدایی | Dalil Shidai</h3><p>اثری احساسی از مجموعه آثار حسین قائدامینی.</p><audio controls preload="none">
 <source src="dalil-shidai.mp3" type="audio/mpeg">
-</audio>
-<a class="btn download" href="dalil-shidai.mp3" download>⬇ دانلود آهنگ</a>
+</audio><a class="btn download" href="dalil-shidai.mp3" download>⬇ دانلود آهنگ</a>
+
 </div>
-</article><article class="music-card">
-<img class="poster" src="sofrehaye-khali-poster.webp" alt="Sofrehaye Khali Poster">
-<div class="music-info">
-<span class="tag">YALDA SPECIAL RELEASE</span>
-<h3>سفره‌های خالی | Sofrehaye Khali</h3>
-<p>روایتی موسیقایی از شب یلدا، دلتنگی و سفره‌های خالی.</p>
-<audio controls preload="none">
+</article><!-- SOFREHAYE KHALI --><article class="music-card"><img class="poster" src="sofrehaye-khali-poster.webp" alt="Sofrehaye Khali Poster"><div class="music-info"><span class="tag">YALDA SPECIAL RELEASE</span>
+
+<h3>سفره‌های خالی | Sofrehaye Khali</h3><p>روایتی موسیقایی از شب یلدا، دلتنگی و سفره‌های خالی.</p><audio controls preload="none">
 <source src="sofrehaye-khali.mp3" type="audio/mpeg">
-</audio>
-<a class="btn download" href="sofrehaye-khali.mp3" download>⬇ دانلود آهنگ</a>
+</audio><a class="btn download" href="sofrehaye-khali.mp3" download>⬇ دانلود آهنگ</a>
+
+</div>
+</article><!-- SHAB YALDA --><article class="music-card"><img class="poster" src="shab_yalda_poster.webp" alt="Shab Yalda Poster"><div class="music-info"><span class="tag">ARABIC RAP | YALDA SPECIAL</span>
+
+<h3>شب یلدا | لَیلَة یَلدا</h3><p>روایتی متفاوت از شب یلدا با اجرای رپ عربی و فضایی خاص و احساسی.</p><audio controls preload="none">
+<source src="shab_yalda.mp3" type="audio/mpeg">
+</audio><a class="btn download" href="shab_yalda.mp3" download>⬇ دانلود آهنگ</a>
+
 </div>
 </article></div>
-</div>
-</section><section class="gallery" id="gallery">
-<div class="wrap"><div class="section-head">
+</div></section><!-- GALLERY --><section class="gallery" id="gallery"><div class="wrap"><div class="section-head">
 <h2>گالری تصاویر</h2>
 <p>VISUAL ART & OFFICIAL POSTERS</p>
 </div><div class="gallery-grid"><figure>
@@ -459,10 +514,11 @@ object-fit:contain;
 </figure><figure>
 <img src="sofrehaye-khali-poster.webp" alt="Sofrehaye Khali">
 <figcaption>SOFREHAYE KHALI | YALDA SPECIAL</figcaption>
+</figure><figure>
+<img src="shab_yalda_poster.webp" alt="Shab Yalda">
+<figcaption>SHAB YALDA | لَیلَة یَلدا</figcaption>
 </figure></div>
-</div>
-</section><section class="about" id="about">
-<div class="wrap"><div class="section-head">
+</div></section><!-- ABOUT --><section class="about" id="about"><div class="wrap"><div class="section-head">
 <h2>درباره هنرمند</h2>
 <p>ABOUT THE ARTIST</p>
 </div><div class="about-box"><h2 style="color:#fff">HOSSEIN GHAEED AMINI</h2><p>
@@ -475,49 +531,31 @@ object-fit:contain;
 ترانه‌سرا و تنظیم‌کننده: حسین قائدامینی<br>
 اجرا: با بهره‌گیری از هوش مصنوعی
 </p></div>
-</div>
-</section><section class="social" id="social">
-<div class="wrap"><div class="section-head">
+</div></section><!-- SOCIAL MEDIA --><section class="social" id="social"><div class="wrap"><div class="section-head">
 <h2>شبکه‌های اجتماعی</h2>
 <p>FOLLOW MY OFFICIAL PAGES</p>
-</div><div class="social-grid"><a class="social-card"
-href="https://www.youtube.com/@HoseinGhaedamini"
+</div><div class="social-grid"><!-- YOUTUBE --><a class="social-card"
+href="https://www.youtube.com/@HOSSINGHAEEDAMINI"
 target="_blank" rel="noopener noreferrer">
 
-<div class="social-icon">▶</div>
-<h3>YouTube</h3>
-<span>کانال رسمی یوتیوب</span>
-</a><a class="social-card"
+<img src="https://cdn.simpleicons.org/youtube/FF0033" alt="YouTube"><h3>YouTube</h3></a><!-- INSTAGRAM --><a class="social-card"
 href="https://www.instagram.com/hoseinghaeedamini?lqvp=M2l1MTJjZm8zMDh6"
 target="_blank" rel="noopener noreferrer">
 
-<div class="social-icon">◎</div>
-<h3>Instagram</h3>
-<span>صفحه رسمی اینستاگرام</span>
-</a><a class="social-card"
+<img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram"><h3>Instagram</h3></a><!-- TIKTOK --><a class="social-card"
 href="https://www.tiktok.com/@aiho30i"
 target="_blank" rel="noopener noreferrer">
 
-<div class="social-icon">♪</div>
-<h3>TikTok</h3>
-<span>صفحه رسمی تیک‌تاک</span>
-</a><a class="social-card"
+<img src="https://cdn.simpleicons.org/tiktok/FFFFFF" alt="TikTok"><h3>TikTok</h3></a><!-- THREADS --><a class="social-card"
 href="https://www.threads.com/@hoseinghaeed.amini"
 target="_blank" rel="noopener noreferrer">
 
-<div class="social-icon">@</div>
-<h3>Threads</h3>
-<span>صفحه رسمی تردز</span>
-</a><a class="social-card"
+<img src="https://cdn.simpleicons.org/threads/FFFFFF" alt="Threads"><h3>Threads</h3></a><!-- TELEGRAM --><a class="social-card"
 href="https://t.me/HoseinGhaeedamini_Music"
 target="_blank" rel="noopener noreferrer">
 
-<div class="social-icon">✈</div>
-<h3>Telegram</h3>
-<span>کانال رسمی موسیقی</span>
-</a></div>
-</div>
-</section></main><footer><img src="logo.png" alt="H Logo"><div>HOSSEIN GHAEED AMINI</div><div>OFFICIAL MUSIC & ART</div><div style="margin-top:10px">
+<img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram"><h3>Telegram</h3></a></div>
+</div></section></main><!-- FOOTER --><footer><img src="logo.png" alt="H Logo"><div>HOSSEIN GHAEED AMINI</div><div>OFFICIAL MUSIC & ART</div><div style="margin-top:10px">
 © 2026 ALL RIGHTS RESERVED
 </div></footer></body>
 </html>
