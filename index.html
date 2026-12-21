@@ -1,14 +1,9 @@
-<!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<!DOCTYPE html><html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080808">
-<meta name="description" content="وب‌سایت رسمی حسین قائدامینی؛ موسیقی، هنر و آثار اختصاصی">
-
-<title>HOSSEIN GHAEED AMINI | Official Website</title>
-
-<style>
+<meta name="description" content="وب‌سایت رسمی حسین قائدامینی؛ موسیقی، هنر و آثار اختصاصی"><title>HOSSEIN GHAEED AMINI | Official Music & Art</title><style>
 :root{
 --gold:#e7b84f;
 --gold2:#fff0b0;
@@ -16,201 +11,379 @@
 --panel:#15130f;
 --muted:#c5bda9;
 }
+
 *{box-sizing:border-box}
+
 html{scroll-behavior:smooth}
+
 body{
-margin:0;background:var(--bg);color:#fff;
-font-family:Tahoma,Arial,sans-serif;line-height:1.9;
+margin:0;
+background:var(--bg);
+color:#fff;
+font-family:Tahoma,Arial,sans-serif;
+line-height:1.9;
 }
+
 a{text-decoration:none;color:inherit}
 img{max-width:100%;display:block}
-.wrap{width:min(1150px,92%);margin:auto}
+
+.wrap{
+width:min(1150px,92%);
+margin:auto;
+}
 
 header{
-position:sticky;top:0;z-index:10;
+position:sticky;
+top:0;
+z-index:10;
 background:rgba(5,5,5,.94);
 backdrop-filter:blur(12px);
 border-bottom:1px solid #80632b;
 }
+
 .nav{
-min-height:78px;display:flex;
-align-items:center;justify-content:space-between;
-gap:15px;flex-wrap:wrap;
+min-height:78px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:15px;
+flex-wrap:wrap;
 }
-.brand{display:flex;align-items:center;gap:12px;color:var(--gold2)}
-.brand img{width:52px;height:52px;object-fit:contain}
-.brand span{font-size:13px;font-weight:bold;letter-spacing:1px}
-nav{display:flex;gap:20px;flex-wrap:wrap;font-size:13px}
+
+.brand{
+display:flex;
+align-items:center;
+gap:12px;
+color:var(--gold2);
+}
+
+.brand img{
+width:52px;
+height:52px;
+object-fit:contain;
+}
+
+.brand span{
+font-size:13px;
+font-weight:bold;
+letter-spacing:1px;
+}
+
+nav{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+font-size:13px;
+}
+
 nav a:hover{color:var(--gold)}
 
 .hero{
 min-height:590px;
-display:grid;place-items:center;text-align:center;
+display:grid;
+place-items:center;
+text-align:center;
 background:
 linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.88)),
 url("background-tehran.webp") center/cover;
 }
+
 .hero-inner{padding:75px 10px}
+
 .hero-logo{
-width:155px;height:155px;
-object-fit:contain;margin:auto auto 15px;
+width:155px;
+height:155px;
+object-fit:contain;
+margin:auto auto 15px;
 filter:drop-shadow(0 0 20px #a77b2b);
 }
-.eyebrow{color:var(--gold);letter-spacing:4px;font-size:12px}
-h1{font-size:clamp(35px,7vw,65px);margin:8px 0;color:white}
-.hero p{color:#e0d5bf;font-size:18px}
-.btn{
-display:inline-block;padding:11px 24px;
-background:linear-gradient(135deg,#fff0b0,#d69a2d);
-color:#17110a;border-radius:8px;
-font-weight:bold;transition:.25s;
+
+.eyebrow{
+color:var(--gold);
+letter-spacing:4px;
+font-size:12px;
 }
-.btn:hover{transform:translateY(-3px);box-shadow:0 0 20px #b98b37}
+
+h1{
+font-size:clamp(35px,7vw,65px);
+margin:8px 0;
+color:white;
+}
+
+.hero p{
+color:#e0d5bf;
+font-size:18px;
+}
+
+.btn{
+display:inline-block;
+padding:11px 24px;
+background:linear-gradient(135deg,#fff0b0,#d69a2d);
+color:#17110a;
+border-radius:8px;
+font-weight:bold;
+transition:.25s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 0 20px #b98b37;
+}
 
 section{padding:75px 0}
-.section-head{text-align:center;margin-bottom:35px}
-.section-head h2{color:var(--gold2);font-size:32px;margin:0}
-.section-head p{color:var(--muted);font-size:14px}
 
-.music{background:linear-gradient(#090909,#17130c,#090909)}
+.section-head{
+text-align:center;
+margin-bottom:35px;
+}
+
+.section-head h2{
+color:var(--gold2);
+font-size:32px;
+margin:0;
+}
+
+.section-head p{
+color:var(--muted);
+font-size:14px;
+}
+
+.music{
+background:linear-gradient(#090909,#17130c,#090909);
+}
+
 .music-grid{
-display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
 gap:25px;
 }
+
 .music-card{
-overflow:hidden;border:1px solid #80632b;
-border-radius:16px;background:var(--panel);
+overflow:hidden;
+border:1px solid #80632b;
+border-radius:16px;
+background:var(--panel);
 box-shadow:0 10px 35px #000;
 transition:.3s;
 }
-.music-card:hover{transform:translateY(-5px);border-color:var(--gold)}
+
+.music-card:hover{
+transform:translateY(-5px);
+border-color:var(--gold);
+}
+
 .poster{
-width:100%;height:350px;object-fit:cover;
+width:100%;
+height:350px;
+object-fit:cover;
 background:#050505;
 }
+
 .music-info{padding:23px}
-.tag{color:var(--gold);font-size:12px;letter-spacing:2px}
-.music-info h3{font-size:26px;margin:5px 0;color:var(--gold2)}
-.music-info p{color:#c9c0ae;font-size:14px}
-audio{width:100%;margin:12px 0;accent-color:var(--gold)}
-.download{font-size:13px;margin-top:8px}
+
+.tag{
+color:var(--gold);
+font-size:12px;
+letter-spacing:2px;
+}
+
+.music-info h3{
+font-size:26px;
+margin:5px 0;
+color:var(--gold2);
+}
+
+.music-info p{
+color:#c9c0ae;
+font-size:14px;
+}
+
+audio{
+width:100%;
+margin:12px 0;
+accent-color:var(--gold);
+}
+
+.download{
+font-size:13px;
+margin-top:8px;
+}
 
 .gallery{
-background:linear-gradient(#000b,#000d),
+background:
+linear-gradient(#000b,#000d),
 url("background-sunset.webp") center/cover fixed;
 }
+
 .gallery-grid{
-display:grid;grid-template-columns:repeat(2,1fr);gap:22px;
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:22px;
 }
+
 .gallery figure{
-margin:0;border:1px solid #80632b;
-border-radius:14px;overflow:hidden;background:#111;
+margin:0;
+border:1px solid #80632b;
+border-radius:14px;
+overflow:hidden;
+background:#111;
 }
+
 .gallery img{
-width:100%;height:330px;object-fit:cover;
+width:100%;
+height:330px;
+object-fit:cover;
 transition:.4s;
 }
-.gallery figure:hover img{transform:scale(1.04)}
+
+.gallery figure:hover img{
+transform:scale(1.04);
+}
+
 .gallery figcaption{
-text-align:center;color:var(--gold2);padding:12px;
+text-align:center;
+color:var(--gold2);
+padding:12px;
 }
 
 .about{
-background:linear-gradient(90deg,#000e,#000b),
+background:
+linear-gradient(90deg,#000e,#000b),
 url("background-tehran.webp") center/cover;
 }
+
 .about-box{
-max-width:850px;margin:auto;text-align:center;
-padding:35px;border:1px solid #80632b;
-border-radius:16px;background:#111d;
+max-width:850px;
+margin:auto;
+text-align:center;
+padding:35px;
+border:1px solid #80632b;
+border-radius:16px;
+background:#111d;
 }
-.about-box p{color:#ded5c4;font-size:15px}
+
+.about-box p{
+color:#ded5c4;
+font-size:15px;
+}
+
 .credits{color:var(--gold2)!important}
 
 .social{background:#0d0c0a}
+
 .social-grid{
-display:grid;grid-template-columns:repeat(4,1fr);
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
 gap:18px;
 }
+
 .social-card{
 border:1px solid #80632b;
 background:linear-gradient(145deg,#1b1811,#090909);
-border-radius:14px;padding:24px 10px;
-text-align:center;transition:.3s;
+border-radius:14px;
+padding:24px 10px;
+text-align:center;
+transition:.3s;
 }
+
 .social-card:hover{
 transform:translateY(-5px);
 border-color:var(--gold2);
 box-shadow:0 0 20px #80632b55;
 }
-.social-icon{font-size:30px;color:var(--gold)}
-.social-card h3{font-size:17px;color:var(--gold2);margin:5px}
-.social-card span{font-size:12px;color:#bdb29d}
+
+.social-icon{
+font-size:30px;
+color:var(--gold);
+}
+
+.social-card h3{
+font-size:17px;
+color:var(--gold2);
+margin:5px;
+}
+
+.social-card span{
+font-size:12px;
+color:#bdb29d;
+}
 
 footer{
-text-align:center;padding:35px 15px;
-background:#050505;border-top:1px solid #80632b;
-color:#a99c82;font-size:12px;
+text-align:center;
+padding:35px 15px;
+background:#050505;
+border-top:1px solid #80632b;
+color:#a99c82;
+font-size:12px;
 }
-footer img{width:70px;height:70px;object-fit:contain;margin:auto auto 8px}
+
+footer img{
+width:70px;
+height:70px;
+object-fit:contain;
+margin:auto auto 8px;
+}
 
 @media(max-width:700px){
-.nav{justify-content:center;padding:12px 0}
-nav{justify-content:center;gap:13px}
-.brand{justify-content:center}
-.hero{min-height:500px}
-.music-grid{grid-template-columns:1fr}
-.gallery-grid{grid-template-columns:1fr}
-.gallery img{height:auto;max-height:500px}
-.social-grid{grid-template-columns:repeat(2,1fr)}
-section{padding:55px 0}
-.poster{height:auto;max-height:500px;object-fit:contain}
-.about-box{padding:22px}
+
+.nav{
+justify-content:center;
+padding:12px 0;
 }
-</style>
-</head>
 
-<body>
+nav{
+justify-content:center;
+gap:13px;
+}
 
-<header>
-<div class="wrap nav">
-<a class="brand" href="#home">
+.brand{justify-content:center}
+
+.hero{min-height:500px}
+
+.music-grid{grid-template-columns:1fr}
+
+.gallery-grid{grid-template-columns:1fr}
+
+.gallery img{
+height:auto;
+max-height:500px;
+}
+
+.social-grid{
+grid-template-columns:repeat(2,minmax(0,1fr));
+}
+
+section{padding:55px 0}
+
+.poster{
+height:auto;
+max-height:500px;
+object-fit:contain;
+}
+
+.about-box{padding:22px}
+
+}
+</style></head><body><header>
+<div class="wrap nav"><a class="brand" href="#home">
 <img src="logo.png" alt="H Logo">
 <span>HOSSEIN GHAEED AMINI</span>
-</a>
-
-<nav>
+</a><nav>
 <a href="#home">خانه</a>
 <a href="#music">آهنگ‌ها</a>
 <a href="#gallery">گالری</a>
 <a href="#about">بیوگرافی</a>
 <a href="#social">ارتباط با من</a>
-</nav>
+</nav></div>
+</header><main><section class="hero" id="home">
+<div class="hero-inner wrap"><img class="hero-logo" src="logo.png" alt="Official Logo"><div class="eyebrow">OFFICIAL MUSIC & ART</div><h1>حسین قائدامینی</h1><p>موسیقی، احساس، هنر و روایت زندگی</p><a class="btn" href="#music">🎧 EXPLORE MY MUSIC</a>
+
 </div>
-</header>
-
-<main>
-
-<section class="hero" id="home">
-<div class="hero-inner wrap">
-<img class="hero-logo" src="logo.png" alt="Official Logo">
-<div class="eyebrow">OFFICIAL MUSIC & ART</div>
-<h1>حسین قائدامینی</h1>
-<p>موسیقی، احساس، هنر و روایت زندگی</p>
-<a class="btn" href="#music">🎧 EXPLORE MY MUSIC</a>
-</div>
-</section>
-
-<section class="music" id="music">
-<div class="wrap">
-<div class="section-head">
+</section><section class="music" id="music">
+<div class="wrap"><div class="section-head">
 <h2>آرشیو موسیقی</h2>
 <p>OFFICIAL MUSIC COLLECTION</p>
-</div>
-
-<div class="music-grid">
-
-<article class="music-card">
+</div><div class="music-grid"><article class="music-card">
 <img class="poster" src="iran-man-poster.webp" alt="Iran Man Poster">
 <div class="music-info">
 <span class="tag">SPECIAL RELEASE</span>
@@ -221,9 +394,7 @@ section{padding:55px 0}
 </audio>
 <a class="btn download" href="iran-man.mp3" download>⬇ دانلود آهنگ</a>
 </div>
-</article>
-
-<article class="music-card">
+</article><article class="music-card">
 <img class="poster" src="madar-poster.png" alt="Madar Poster">
 <div class="music-info">
 <span class="tag">EMOTIONAL RELEASE</span>
@@ -234,9 +405,7 @@ section{padding:55px 0}
 </audio>
 <a class="btn download" href="madar.mp3" download>⬇ دانلود آهنگ</a>
 </div>
-</article>
-
-<article class="music-card">
+</article><article class="music-card">
 <img class="poster" src="ey-eshgh-man-poster.png" alt="Ey Eshgh Man Poster">
 <div class="music-info">
 <span class="tag">NEW RELEASE</span>
@@ -247,9 +416,7 @@ section{padding:55px 0}
 </audio>
 <a class="btn download" href="ey-eshgh-man.mp3" download>⬇ دانلود آهنگ</a>
 </div>
-</article>
-
-<article class="music-card">
+</article><article class="music-card">
 <img class="poster" src="dalil-shidai-poster.png" alt="Dalil Shidai Poster">
 <div class="music-info">
 <span class="tag">NEW RELEASE</span>
@@ -260,123 +427,97 @@ section{padding:55px 0}
 </audio>
 <a class="btn download" href="dalil-shidai.mp3" download>⬇ دانلود آهنگ</a>
 </div>
-</article>
-
+</article><article class="music-card">
+<img class="poster" src="sofrehaye-khali-poster.webp" alt="Sofrehaye Khali Poster">
+<div class="music-info">
+<span class="tag">YALDA SPECIAL RELEASE</span>
+<h3>سفره‌های خالی | Sofrehaye Khali</h3>
+<p>روایتی موسیقایی از شب یلدا، دلتنگی و سفره‌های خالی.</p>
+<audio controls preload="none">
+<source src="sofrehaye-khali.mp3" type="audio/mpeg">
+</audio>
+<a class="btn download" href="sofrehaye-khali.mp3" download>⬇ دانلود آهنگ</a>
 </div>
+</article></div>
 </div>
-</section>
-
-<section class="gallery" id="gallery">
-<div class="wrap">
-<div class="section-head">
+</section><section class="gallery" id="gallery">
+<div class="wrap"><div class="section-head">
 <h2>گالری تصاویر</h2>
 <p>VISUAL ART & OFFICIAL POSTERS</p>
-</div>
-
-<div class="gallery-grid">
-<figure>
+</div><div class="gallery-grid"><figure>
 <img src="madar-poster.png" alt="Madar">
 <figcaption>MADAR</figcaption>
-</figure>
-<figure>
+</figure><figure>
 <img src="ey-eshgh-man-poster.png" alt="Ey Eshgh Man">
 <figcaption>EY ESHGH MAN</figcaption>
-</figure>
-<figure>
+</figure><figure>
 <img src="dalil-shidai-poster.png" alt="Dalil Shidai">
 <figcaption>DALIL SHIDAI</figcaption>
-</figure>
-<figure>
+</figure><figure>
 <img src="iran-man-poster.webp" alt="Iran Man">
 <figcaption>IRAN MAN</figcaption>
-</figure>
+</figure><figure>
+<img src="sofrehaye-khali-poster.webp" alt="Sofrehaye Khali">
+<figcaption>SOFREHAYE KHALI | YALDA SPECIAL</figcaption>
+</figure></div>
 </div>
-</div>
-</section>
-
-<section class="about" id="about">
-<div class="wrap">
-<div class="section-head">
+</section><section class="about" id="about">
+<div class="wrap"><div class="section-head">
 <h2>درباره هنرمند</h2>
 <p>ABOUT THE ARTIST</p>
-</div>
-
-<div class="about-box">
-<h2 style="color:#fff">HOSSEIN GHAEED AMINI</h2>
-
-<p>
+</div><div class="about-box"><h2 style="color:#fff">HOSSEIN GHAEED AMINI</h2><p>
 حسین قائدامینی، هنرمند، ترانه‌سرا و فعال در عرصه تولید آثار موسیقایی است که با نگاهی احساسی و خلاقانه، به خلق آثاری با مضامین انسانی، اجتماعی و عاطفی می‌پردازد.
-</p>
-
-<p>
+</p><p>
 فعالیت هنری او بر پایه تلفیق شعر، موسیقی و تصویر شکل گرفته است. تلاش برای ارائه آثاری متفاوت، انتقال احساسات عمیق انسانی و روایت داستان‌هایی از زندگی، عشق، دلتنگی، هویت و امید، از ویژگی‌های مسیر هنری اوست.
-</p>
-
-<p>
+</p><p>
 این مجموعه، دریچه‌ای به دنیای هنری حسین قائدامینی و بستری برای معرفی آثار موسیقایی، پوسترها و پروژه‌های هنری اوست.
-</p>
-
-<p class="credits">
+</p><p class="credits">
 ترانه‌سرا و تنظیم‌کننده: حسین قائدامینی<br>
 اجرا: با بهره‌گیری از هوش مصنوعی
-</p>
+</p></div>
 </div>
-</div>
-</section>
-
-<section class="social" id="social">
-<div class="wrap">
-<div class="section-head">
+</section><section class="social" id="social">
+<div class="wrap"><div class="section-head">
 <h2>شبکه‌های اجتماعی</h2>
 <p>FOLLOW MY OFFICIAL PAGES</p>
-</div>
-
-<div class="social-grid">
-
-<a class="social-card"
+</div><div class="social-grid"><a class="social-card"
 href="https://www.youtube.com/@HoseinGhaedamini"
 target="_blank" rel="noopener noreferrer">
+
 <div class="social-icon">▶</div>
 <h3>YouTube</h3>
 <span>کانال رسمی یوتیوب</span>
-</a>
-
-<a class="social-card"
-href="https://www.instagram.com/hoseinghaeedamini/"
+</a><a class="social-card"
+href="https://www.instagram.com/hoseinghaeedamini?lqvp=M2l1MTJjZm8zMDh6"
 target="_blank" rel="noopener noreferrer">
+
 <div class="social-icon">◎</div>
 <h3>Instagram</h3>
 <span>صفحه رسمی اینستاگرام</span>
-</a>
-
-<a class="social-card"
+</a><a class="social-card"
 href="https://www.tiktok.com/@aiho30i"
 target="_blank" rel="noopener noreferrer">
+
 <div class="social-icon">♪</div>
 <h3>TikTok</h3>
 <span>صفحه رسمی تیک‌تاک</span>
-</a>
-
-<a class="social-card"
+</a><a class="social-card"
 href="https://www.threads.com/@hoseinghaeed.amini"
 target="_blank" rel="noopener noreferrer">
+
 <div class="social-icon">@</div>
 <h3>Threads</h3>
 <span>صفحه رسمی تردز</span>
-</a>
+</a><a class="social-card"
+href="https://t.me/HoseinGhaeedamini_Music"
+target="_blank" rel="noopener noreferrer">
 
+<div class="social-icon">✈</div>
+<h3>Telegram</h3>
+<span>کانال رسمی موسیقی</span>
+</a></div>
 </div>
-</div>
-</section>
-
-</main>
-
-<footer>
-<img src="logo.png" alt="H Logo">
-<div>HOSSEIN GHAEED AMINI</div>
-<div>OFFICIAL MUSIC & ART</div>
-<div style="margin-top:10px">© 2026 ALL RIGHTS RESERVED</div>
-</footer>
-
-</body>
+</section></main><footer><img src="logo.png" alt="H Logo"><div>HOSSEIN GHAEED AMINI</div><div>OFFICIAL MUSIC & ART</div><div style="margin-top:10px">
+© 2026 ALL RIGHTS RESERVED
+</div></footer></body>
 </html>
